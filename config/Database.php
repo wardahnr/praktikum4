@@ -1,9 +1,9 @@
 <?php
     class Database {
     private $host = "localhost";
-    private $db_name = "praktikum";
-    private $username = "wardahnr";
-    private $password = "wardah123";
+    private $db_name = "kampus";
+    private $username = "root";
+    private $password = "";
     public $conn;
     public function getConnection() {
     $this->conn = null;
